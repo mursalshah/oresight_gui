@@ -1,0 +1,15 @@
+{
+  "image_path": "/Users/mursalmurtazashah/OreSight_GUI/backend/uploads/tile_0000.tif",
+  "image_size": "256x256",
+  "bands": 6,
+  "total_tiles": 9,
+  "tiles_with_minerals": 9,
+  "mineral_pixels": 24022,
+  "coverage_percent": 36.6546630859375,
+  "mean_probability": 0.5119972825050354,
+  "threshold": 0.51,
+  "tile_size": 128,
+  "overlap": 16,
+  "elapsed_sec": 0.5207881927490234,
+  "clusters": 20
+}
